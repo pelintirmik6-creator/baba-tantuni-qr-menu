@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baba Tantuni Yönetim Paneli</title>
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+<body>
+
+<div class="login-box">
+
+    <h1>BABA TANTUNİ</h1>
+    <h2>Yönetim Paneli</h2>
+
+    <input
+        type="text"
+        id="username"
+        placeholder="Kullanıcı Adı"
+    >
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Şifre"
+    >
+
+    <button id="loginBtn">
+        Giriş Yap
+    </button>
+
+</div>
+
+<div id="panel" style="display:none;">
+
+    <header>
+
+        <h1>🍴 Baba Tantuni</h1>
+
+        <button id="logoutBtn">
+            Çıkış Yap
+        </button>
+
+    </header>
+
+    <section class="add-product">
+
+        <h2>Yeni Ürün</h2>
+
+        <input id="ad" placeholder="Ürün Adı">
+
+        <input id="kategori" placeholder="Kategori">
+
+        <input id="fiyat" placeholder="Fiyat">
+
+        <input id="kalori" placeholder="Kalori">
+
+        <input id="protein" placeholder="Protein">
+
+        <input id="karbonhidrat" placeholder="Karbonhidrat">
+
+        <input id="yag" placeholder="Yağ">
+
+        <input id="lif" placeholder="Lif">
+
+        <input id="tuz" placeholder="Tuz">
+
+        <input id="alerjen" placeholder="Alerjen">
+
+        <textarea
+            id="icerik"
+            placeholder="İçerik"
+        ></textarea>
+
+        <button id="saveBtn">
+            Ürünü Kaydet
+        </button>
+
+    </section>
+
+    <section>
+
+        <h2>Ürün Listesi</h2>
+
+        <div id="urunler"></div>
+<h2>Eklenen Ürünler</h2>
+
+<table id="urunTablo">
+    <thead>
+        <tr>
+            <th>Ürün</th>
+            <th>Kategori</th>
+            <th>Fiyat</th>
+            <th>İşlem</th>
+        </tr>
+    </thead>
+
+    <tbody></tbody>
+
+</table>
+    </section>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>

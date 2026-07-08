@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+.login-box{
+    width:400px;
+    max-width:90%;
+    margin:80px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.login-box h1{
+    color:#a3282f;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#666;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.login-box button{
+    width:100%;
+    padding:12px;
+    background:#a3282f;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.login-box button:hover{
+    background:#851f26;
+}
+
+#panel{
+    width:95%;
+    max-width:1200px;
+    margin:30px auto;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#a3282f;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+header button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.add-product{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.add-product h2{
+    margin-bottom:20px;
+}
+
+.add-product input,
+.add-product textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+    border:1px solid #ddd;
+    border-radius:6px;
+}
+
+.add-product textarea{
+    height:100px;
+    resize:vertical;
+}
+
+#saveBtn{
+    background:#a3282f;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#urunler{
+    background:white;
+    border-radius:10px;
+    padding:20px;
+}#urunTablo{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+}
+
+#urunTablo th,
+#urunTablo td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:left;
+}
+
+#urunTablo th{
+    background:#a3282f;
+    color:white;
+}
+
+.silBtn{
+    background:#d32f2f;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.silBtn:hover{
+    background:#b71c1c;
+}
