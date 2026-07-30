@@ -11,23 +11,34 @@
 <body>
 
 <header class="header">
-    <img src="logo.jpeg" class="logo" alt="Logo">
+
+    <img src="logo.jpeg" class="logo" alt="Baba Tantuni Logo">
+
     <h1>BABA TANTUNİ</h1>
+
     <p>QR Menü</p>
+
 </header>
+<div id="kategoriler" class="kategoriler"></div>
 
 <div class="container">
 
     <input
         type="text"
         id="search"
-        placeholder="🔍 Ürün Ara...">
+        placeholder="Ürün Ara..."
+    >
 
     <div id="menu"></div>
+    <div id="bosMesaj" style="display:none;">
+    Ürün bulunamadı.
+</div>
 
 </div>
 
+
 <div id="modal" class="modal">
+
     <div class="modal-content">
 
         <span id="close">&times;</span>
@@ -35,6 +46,7 @@
         <div id="modal-body"></div>
 
     </div>
+
 </div>
 
 <script type="module" src="script.js"></script>

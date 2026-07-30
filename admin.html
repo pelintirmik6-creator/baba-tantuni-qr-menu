@@ -1,110 +1,250 @@
 <!DOCTYPE html>
 <html lang="tr">
+
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Baba Tantuni Yönetim Paneli</title>
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Panel</title>
 
 <link rel="stylesheet" href="admin.css">
 
 </head>
 <body>
+<div id="loginBox">
 
-<div class="login-box">
+<h2>Admin Giriş</h2>
 
-    <h1>BABA TANTUNİ</h1>
-    <h2>Yönetim Paneli</h2>
+<input
+id="sifre"
+type="password"
+placeholder="Şifre">
 
-    <input
-        type="text"
-        id="username"
-        placeholder="Kullanıcı Adı"
-    >
-
-    <input
-        type="password"
-        id="password"
-        placeholder="Şifre"
-    >
-
-    <button id="loginBtn">
-        Giriş Yap
-    </button>
+<button id="girisBtn">
+Giriş Yap
+</button>
 
 </div>
 
-<div id="panel" style="display:none;">
+<div class="container" id="adminPanel" style="display:none;">
 
-    <header>
+<header class="topbar">
 
-        <h1>🍴 Baba Tantuni</h1>
+    <div class="logo-area">
+        <img src="logo.jpeg" class="admin-logo">
 
-        <button id="logoutBtn">
-            Çıkış Yap
-        </button>
+        <div>
+            <h2>Baba Tantuni</h2>
+            <span>Yönetim Paneli</span>
+        </div>
 
-    </header>
+    </div>
 
-    <section class="add-product">
+    <button class="logoutBtn">Çıkış</button>
 
-        <h2>Yeni Ürün</h2>
+</header>
 
-        <input id="ad" placeholder="Ürün Adı">
+<h1>🍽 Baba Tantuni Admin Panel</h1>
+<div class="dashboard">
 
-        <input id="kategori" placeholder="Kategori">
+    <div class="dashboard">
 
-        <input id="fiyat" placeholder="Fiyat">
+    <div class="card">
+        <h3>📦 Toplam Ürün</h3>
+        <p id="toplamUrun">0</p>
+    </div>
 
-        <input id="kalori" placeholder="Kalori">
+    <div class="card">
+        <h3>📂 Kategori</h3>
+        <p id="kategoriSayisi">0</p>
+    </div>
 
-        <input id="protein" placeholder="Protein">
+    <div class="card">
+        <h3>💰 Ortalama Fiyat</h3>
+        <p id="ortalamaFiyat">0 ₺</p>
+    </div>
 
-        <input id="karbonhidrat" placeholder="Karbonhidrat">
+    <div class="card">
+        <h3>👁 Aktif Ürün</h3>
+        <p id="aktifUrun">0</p>
+    </div>
 
-        <input id="yag" placeholder="Yağ">
+    <div class="card">
+        <h3>🕒 Son Güncelleme</h3>
+        <p id="sonGuncelleme">Bugün</p>
+    </div>
 
-        <input id="lif" placeholder="Lif">
-
-        <input id="tuz" placeholder="Tuz">
-
-        <input id="alerjen" placeholder="Alerjen">
-
-        <textarea
-            id="icerik"
-            placeholder="İçerik"
-        ></textarea>
-
-        <button id="saveBtn">
-            Ürünü Kaydet
-        </button>
-
-    </section>
-
-    <section>
-
-        <h2>Ürün Listesi</h2>
-
-        <div id="urunler"></div>
-<h2>Eklenen Ürünler</h2>
-
-<table id="urunTablo">
-    <thead>
-        <tr>
-            <th>Ürün</th>
-            <th>Kategori</th>
-            <th>Fiyat</th>
-            <th>İşlem</th>
-        </tr>
-    </thead>
-
-    <tbody></tbody>
-
-</table>
-    </section>
+    <div class="card">
+        <h3>🌐 QR Menü</h3>
+        <p style="color:green;">Yayında</p>
+    </div>
 
 </div>
 
-<script type="module" src="admin.js"></script>
+</div>
+<input
+id="searchInput"
+type="text"
+placeholder=" Ürün Ara...">
+<h2 class="form-title">➕ Yeni Ürün Ekle</h2>
+<form id="urunForm">
+<input
+id="ad"
+placeholder="Ürün Adı"
+required>
+<select id="kategori" required>
+
+<option value="">Kategori Seç</option>
+
+<option>Tantuni</option>
+<option>Çiğköfte</option>
+<option>Çorbalar</option>
+<option>Ev Yemekleri</option>
+<option>Kahvaltı</option>
+<option>Atıştırmalık</option>
+<option>Tatlı</option>
+<option>İçecek</option>
+
+</select>
+
+<input
+id="fiyat"
+type="number"
+placeholder="Fiyat"
+required>
+
+<input
+id="sira"
+type="number"
+placeholder="Sıra No">
+<input
+type="file"
+id="resim"
+accept="image/*">
+<textarea
+id="icerik"
+placeholder="İçerik"></textarea>
+
+<input
+id="alerjen"
+placeholder="Alerjen">
+
+<input
+id="kalori"
+placeholder="Kalori">
+
+<input
+id="protein"
+placeholder="Protein">
+
+<input
+id="karbonhidrat"
+placeholder="Karbonhidrat">
+
+<input
+id="yag"
+placeholder="Yağ">
+
+<input
+id="lif"
+placeholder="Lif">
+
+<input
+id="tuz"
+placeholder="Tuz">
+
+<select id="domuz">
+    <option value="Hayır">🐷 Domuz Ürünü: Hayır</option>
+    <option value="Evet">🐷 Domuz Ürünü: Evet</option>
+</select>
+
+<select id="alkol">
+    <option value="Hayır">🍺 Alkol: Hayır</option>
+    <option value="Evet">🍺 Alkol: Evet</option>
+</select>
+<button>
+
+Ürün Ekle
+
+</button>
+
+</form>
+<div id="editModal" class="modal" style="display:none;">
+    <div class="modal-content">
+        <span id="kapat">&times;</span>
+
+        <h2>Ürün Düzenle</h2>
+
+        <input id="eAd" placeholder="Ürün Adı">
+        <select id="eKategori">
+
+<option>Tantuni</option>
+<option>Çiğköfte</option>
+<option>Çorbalar</option>
+<option>Ev Yemekleri</option>
+<option>Kahvaltı</option>
+<option>Atıştırmalık</option>
+<option>Tatlı</option>
+<option>İçecek</option>
+
+</select>
+        <input id="eFiyat" type="number" placeholder="Fiyat">
+
+ <label>İçerik</label>
+<textarea id="eIcerik"></textarea>
+
+<label>Alerjen</label>
+<input id="eAlerjen">
+
+<label>Kalori</label>
+<input id="eKalori">
+
+<label>Protein</label>
+<input id="eProtein">
+
+<label>Karbonhidrat</label>
+<input id="eKarbonhidrat">
+
+<label>Yağ</label>
+<input id="eYag">
+
+<label>Lif</label>
+<input id="eLif">
+
+<label>Tuz</label>
+<input id="eTuz">
+
+<label>Domuz Ürünü</label>
+<select id="eDomuz">
+    <option value="Hayır">Hayır</option>
+    <option value="Evet">Evet</option>
+</select>
+
+<label>Alkol</label>
+<select id="eAlkol">
+    <option value="Hayır">Hayır</option>
+    <option value="Evet">Evet</option>
+</select>
+
+<label>Resim Yolu</label>
+<input id="eResim" placeholder="images/et-durum.jpg">
+   
+        <button id="kaydetBtn">Kaydet</button>
+
+    </div>
+</div>
+<hr>
+
+<div id="urunler"></div>
+
+</div>
+
+<script type="module"
+src="admin.js"></script>
 
 </body>
+
 </html>
